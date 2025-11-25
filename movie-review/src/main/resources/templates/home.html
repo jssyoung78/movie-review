@@ -7,11 +7,15 @@
 <body>
 <h1>🎬 내 인생 영화 리뷰</h1>
 <hr> <h3>현재 상영작 (리뷰 목록)</h3>
+<!--배달받은 데이터를 뜯어서 보여주면 됩니다.
+**타임리프(Thymeleaf)**라는 친구가 반복문(for)을 대신 돌려줍니다.-->
 <ul>
-    <li>아직 등록된 리뷰가 없습니다.</li>
-    <li>(나중에 여기에 DB 글이 나옵니다)</li>
-</ul>
+    <li th:each="review : ${reviews}">
+        <b th:text="${review.title}">영화 제목</b>
 
+        (⭐ <span th:text="${review.score}">5</span>점)
+    </li>
+</ul>
 <hr>
 <button>리뷰 등록하기</button>
 </body>
