@@ -53,6 +53,7 @@ public class MovieReviewApplication {
             // 가짜 데이터 2번
             MovieReview review2 = new MovieReview();
             review2.setTitle("어바웃 타임");
+
             review2.setContent("사랑스러운 영화입니다.");
             review2.setScore(4);
             repository.save(review2); // 저장!
